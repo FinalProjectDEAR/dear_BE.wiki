@@ -12,7 +12,7 @@
 ## 게시판
 
 ![투표](https://user-images.githubusercontent.com/89297942/170924764-767b5af5-f2be-4005-ab9a-264f89184f45.gif)
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/89297942/170940602-b0e1fd6f-ef40-4f16-92b3-31c9af5e627f.gif)
+![알림](https://user-images.githubusercontent.com/89297942/170940602-b0e1fd6f-ef40-4f16-92b3-31c9af5e627f.gif)
 
 
 * 익명상담소에서는 익명으로 게시글을 작성할 수 있습니다.
@@ -21,9 +21,11 @@
 * 투표 게시글을 작성할때는 2가지의 투표 항목을 작성할 수 있으며, 투표 항목당 1장의 이미지 업로드가 가능합니다.
 
 
+
+
 ## 음성채팅 서비스
 
-![고민러매칭](https://user-images.githubusercontent.com/89297942/170924537-7ef17083-8828-4c64-ace2-6f5bbb4ed237.gif)
+![채팅](https://user-images.githubusercontent.com/89297942/170942505-0e21e4af-74cc-4d91-8262-41b576ccb57a.gif)
 ![리스너매칭](https://user-images.githubusercontent.com/89297942/170924541-58f10374-7c93-4163-a0e8-961e2dbdc3ab.gif)
 
 * 메인페이지에서 상담신청 (왼쪽), 상담해주기(오른쪽) 버튼을 통해, 실시간 오디오 채팅 매칭을 시도할 수 있습니다.   
@@ -41,7 +43,7 @@
 * 음성 채팅을 시작하기 위한 버튼이 존재하고 이달의 명예 리스너 Top 5 와 인기 게시물 , 상담 후기를 확인할 수 있습니다.
 
 ## 마이페이지
-![마이페이지](https://user-images.githubusercontent.com/89297942/170939795-28a0d0e5-4c8c-4bb8-a8ab-bbc907e85f7a.gif)
+![마이페이지](https://user-images.githubusercontent.com/89297942/170942527-4aa28e0e-71f9-4d30-80c9-d75eb368207b.gif)
  * 첫 로그인때 작성한 멤버의 필수정보를 확인하고 수정할 수 있는 공간입니다.
  * 상담 히스토리를 확인하며 누구와 언제 상담했는지 알 수 있습니다.
  * 상담이 끝나고 상대방에게 받은 tag를 확인할 수 있으며 몇명이 나를 찜했는지 알 수 있습니다.
